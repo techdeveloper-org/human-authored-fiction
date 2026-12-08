@@ -9,7 +9,7 @@
 | **Price** | $3.99–$6.99 Kindle |
 | **Status** | **Do not build.** It is the negation of this portfolio's thesis |
 
-> Evidence tags: **[S]** sourced · **[D]** directional · **[A]** our assumption. See the [playbook legend](https://github.com/techdeveloper-org/AI-Ebooks-India/blob/main/README.md#2-evidence-legend-read-this-before-trusting-any-number).
+> Evidence tags: **[S]** sourced · **[D]** directional · **[A]** our assumption. See the [playbook legend](README.md.
 
 ---
 
@@ -55,7 +55,7 @@ This entry does not fail on one dimension. It fails on the **premise of the port
 
 ### 2.1 The structural objection
 
-This portfolio's entire thesis, stated in [README §1](https://github.com/techdeveloper-org/AI-Ebooks-India/blob/main/README.md#1-the-single-most-important-reframe), is:
+This portfolio's entire thesis, stated in [README §1](README.md, is:
 
 > *We are building a repeatable AI production pipeline that turns one domain of genuine expertise into a family of priced knowledge products.*
 
@@ -85,7 +85,7 @@ The declining sales share of AI-free books **[D]** describes a market-wide shift
 
 The 31% AI-detection figure **[D]** describes what happens when production cost approaches zero: the shelf fills, quality signals collapse, and everyone's returns fall together.
 
-**This is the direct evidence for [README §15](https://github.com/techdeveloper-org/AI-Ebooks-India/blob/main/README.md#15-the-anti-portfolio--what-we-deliberately-will-not-publish)'s prohibition on high-volume AI publishing.** Producing ten titles a month is not a faster route to the same outcome — it makes you part of the problem the market is currently rejecting, and it risks the KDP account that carries every other title.
+**This is the direct evidence for [README §15](README.md's prohibition on high-volume AI publishing.** Producing ten titles a month is not a faster route to the same outcome — it makes you part of the problem the market is currently rejecting, and it risks the KDP account that carries every other title.
 
 ---
 
@@ -112,4 +112,4 @@ That is [title 03](03-ai-playbooks-indian-professions.md), [title 04](04-freelan
 
 ---
 
-*Related: [Playbook README](https://github.com/techdeveloper-org/AI-Ebooks-India/blob/main/README.md) · [03 — AI for Indian Professions](03-ai-playbooks-indian-professions.md) · [Anti-portfolio](https://github.com/techdeveloper-org/AI-Ebooks-India/blob/main/README.md#15-the-anti-portfolio--what-we-deliberately-will-not-publish)*
+*Related: [Playbook README](README.md · [03 — AI for Indian Professions](03-ai-playbooks-indian-professions.md) · [Anti-portfolio](README.md*
