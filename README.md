@@ -14,7 +14,7 @@ Fiction that reads like a person wrote it, in genres flooded with AI text — a 
 
 ## The problem
 
-Fiction that reads like a person wrote it, in genres flooded with AI text — a trust play rather than a production play.
+AI has flooded genre fiction, which makes human authorship a trust signal. But the value is craft and voice, not a repeatable production pipeline.
 
 The long version — demand evidence, buyer, competitive read, unit economics, moat and go-to-market — is in [`PLAYBOOK.md`](PLAYBOOK.md).
 
